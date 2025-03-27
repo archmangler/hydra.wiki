@@ -4,6 +4,10 @@
 
 This paper explores the inefficiencies of current software development methodologies and introduces a novel approach based on the Law of Supply and Demand. By conceptualizing the software development team as a free market, this model aims to optimize resource utilization, enhance innovation, and improve delivery quality. The proposed system leverages modern technologies, including AI and blockchain, to automate and democratize the software development process.
 
+Note that a complete, detailed exploration of this concept is available in the article at this link:
+
+[The Software Development Team as a Market: A “Capitalist” Model](https://medium.com/@traiano_1008/the-software-development-team-as-a-market-a-capitalist-model-f9bb16a098c7)
+
 ## Introduction
 
 Modern software development methodologies are inefficient, delivering software below expected quality and after desired deadlines. Even with best practices, these methodologies fail to satisfy market demands for rapid, high-quality, cost-effective solutions. This paper introduces a model based on economic principles of supply and demand to address these challenges.
